@@ -1,8 +1,8 @@
 {
-  "version": "2.2.6",
+  "version": "2.2.7",
   "force_update": false,
   "download_url": "https://pypi.org/project/mobileauto-pro/",
   "changelog": [
-    "新增：多画面群控矩阵视图（多台手机同屏实时显示，操控一台其余跟着一起动）"
+    "修复：彻底解决多画面群控全部回桌面后卡顿问题（scid 隔离 + 控制通道毫秒级直通 + 断流自愈）"
   ]
 }
