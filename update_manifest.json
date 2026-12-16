@@ -1,0 +1,11 @@
+{
+  "version": "2.1.1",
+  "force_update": false,
+  "download_url": "https://pypi.org/project/mobileauto-pro/",
+  "changelog": [
+    "默认开启免登录全功能开放模式，安装即可使用",
+    "60fps scrcpy H.264 硬件编码实时投屏与 WebCodecs 硬解",
+    "UI 控件树高亮、XPath 生成、操作录制与 Python 脚本导出",
+    "APK 安装、剪贴板同步、多设备群控与内置 AI MCP Server"
+  ]
+}
