@@ -1,8 +1,9 @@
 {
-  "version": "2.2.2",
+  "version": "2.2.3",
   "force_update": false,
   "download_url": "https://pypi.org/project/mobileauto-pro/",
   "changelog": [
-    "优化：免费版投屏分辨率提升至 960p / 24fps（3.5Mbps），VIP 提升至 1440p / 60fps（8Mbps）"
+    "修复：从检查模式切回操作模式时偶发画面卡死问题",
+    "优化：免费版投屏分辨率提升至 960p / 24fps，VIP 提升至 1440p / 60fps"
   ]
 }
