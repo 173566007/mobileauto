@@ -1,8 +1,8 @@
 {
-  "version": "2.2.8",
+  "version": "2.2.9",
   "force_update": false,
   "download_url": "https://pypi.org/project/mobileauto-pro/",
   "changelog": [
-    "优化：多画面群控与同步群控严格以右侧勾选列表为准，未勾选设备不参与同步"
+    "优化：所有群控开关（同步群控、多画面群控、批量操作）统一整合到右侧「⚡ 群控/MCP」面板"
   ]
 }
