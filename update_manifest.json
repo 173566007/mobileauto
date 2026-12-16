@@ -1,8 +1,9 @@
 {
-  "version": "2.2.10",
+  "version": "2.2.12",
   "force_update": false,
   "download_url": "https://pypi.org/project/mobileauto-pro/",
   "changelog": [
-    "优化：新增群控醒目状态条与一键退出群控、电源键防误触确认、勾选状态实时联动画面卡片"
+    "新增：底部与群控快捷功能栏（直达设置/Wi-Fi/开发者/浏览器、亮屏息屏、上下滑、清后台、横竖屏、一键截屏）",
+    "修复：单画面与多画面鼠标拖拽粘滞跟随问题"
   ]
 }
