@@ -1,11 +1,10 @@
 {
-  "version": "2.1.1",
+  "version": "2.2.0",
   "force_update": false,
   "download_url": "https://pypi.org/project/mobileauto-pro/",
   "changelog": [
-    "默认开启免登录全功能开放模式，安装即可使用",
-    "60fps scrcpy H.264 硬件编码实时投屏与 WebCodecs 硬解",
-    "UI 控件树高亮、XPath 生成、操作录制与 Python 脚本导出",
-    "APK 安装、剪贴板同步、多设备群控与内置 AI MCP Server"
+    "默认接入云端鉴权与卡密系统，支持免费版与 VIP 会员分级",
+    "免费版开放：第 1 台设备 20fps 投屏、控件检查高亮与 XPath 提取",
+    "VIP 专享：60fps 超清流、多设备并发、录制导出 Python、APK 安装、群控与 MCP"
   ]
 }
