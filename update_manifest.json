@@ -1,8 +1,8 @@
 {
-  "version": "2.2.7",
+  "version": "2.2.8",
   "force_update": false,
   "download_url": "https://pypi.org/project/mobileauto-pro/",
   "changelog": [
-    "修复：彻底解决多画面群控全部回桌面后卡顿问题（scid 隔离 + 控制通道毫秒级直通 + 断流自愈）"
+    "优化：多画面群控与同步群控严格以右侧勾选列表为准，未勾选设备不参与同步"
   ]
 }
