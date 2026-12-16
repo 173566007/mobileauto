@@ -1,11 +1,8 @@
 {
-  "version": "2.2.1",
+  "version": "2.2.2",
   "force_update": false,
   "download_url": "https://pypi.org/project/mobileauto-pro/",
   "changelog": [
-    "优化：uiauto.dev 同款父子折叠树与双向高亮联动（单击自动展开定位）",
-    "优化：检查模式支持滚轮切换重叠层、浅色交互轮廓、双击穿透点击",
-    "新增：仅可点击/含文本过滤、面包屑父级跳转、u2 代码一键复制、加入录制",
-    "新增：右侧元素展示区域支持左右拖拽自由调宽并记忆宽度"
+    "优化：免费版投屏分辨率提升至 960p / 24fps（3.5Mbps），VIP 提升至 1440p / 60fps（8Mbps）"
   ]
 }
