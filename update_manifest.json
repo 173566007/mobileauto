@@ -1,9 +1,8 @@
 {
-  "version": "2.2.5",
+  "version": "2.2.6",
   "force_update": false,
   "download_url": "https://pypi.org/project/mobileauto-pro/",
   "changelog": [
-    "优化：VIP 默认调整为 1080p / 45fps / 4Mbps，无线 Wi-Fi 控机更丝滑",
-    "新增：支持自由切换画质档位（流畅 720p / 高清 1080p / 超清 1440p）"
+    "新增：多画面群控矩阵视图（多台手机同屏实时显示，操控一台其余跟着一起动）"
   ]
 }
